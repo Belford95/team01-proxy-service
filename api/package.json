@@ -1,0 +1,9 @@
+{
+  "name": "team01-proxy-service",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {}
+}
